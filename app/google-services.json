@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218827417291",
+    "project_id": "govtschemeapp-c9fa5",
+    "storage_bucket": "govtschemeapp-c9fa5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218827417291:android:5f688dbc2187dc602b9d4e",
+        "android_client_info": {
+          "package_name": "com.example.govtschemefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvEdAwvjRyEKCj33MoCfxqTKWooQwOQ0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
